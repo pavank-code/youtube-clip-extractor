@@ -1,0 +1,24 @@
+{
+  "name": "youtube-clip-extractor",
+  "version": "0.1.0",
+  "description": "Mock self-hosted backend for YouTube highlight clip generator (Zapier-friendly)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "youtube",
+    "clips",
+    "mock",
+    "zapier",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
